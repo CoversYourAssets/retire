@@ -1,0 +1,20 @@
+[package]
+name = "retire"
+version = "0.1.0"
+edition = "2024"
+description = "Monte Carlo retirement simulator - will you have enough?"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/coversyourassets/retire"
+keywords = ["retirement", "monte-carlo", "finance", "fire", "simulation"]
+categories = ["command-line-utilities", "simulation"]
+
+[[bin]]
+name = "retire"
+path = "src/main.rs"
+
+[package.metadata.binstall]
+pkg-url = "{ repo }/releases/download/v{ version }/{ name }-{ target }.tar.gz"
+bin-dir = "{ bin }{ binary-ext }"
+pkg-fmt = "tgz"
+
+[dependencies]
